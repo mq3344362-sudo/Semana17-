@@ -1,0 +1,187 @@
+body {
+            background-color: #F5F5F5;
+            font-family: 'Roboto', sans-serif;
+            font-size: 16px;
+        }
+        
+        h1, h2, h3, h4, h5, h6 {
+            font-family: 'Montserrat', sans-serif;
+        }
+        
+        h1 {
+            font-size: 32px;
+        }
+        
+        nav {
+            background-color: #43A047;
+            box-shadow: 0 2px 4px rgba(0,0,0,0.1);
+        }
+        
+        .brand-logo {
+            font-family: 'Montserrat', sans-serif;
+            font-weight: 700;
+        }
+        
+        .sidenav {
+            background-color: #43A047;
+        }
+        
+        .sidenav li > a {
+            color: white;
+        }
+        
+        .hero-section {
+            background: linear-gradient(135deg, #43A047 0%, #2E7D32 100%);
+            color: white;
+            padding: 80px 0 60px 0;
+            margin-top: 56px;
+        }
+        
+        .hero-section h1 {
+            font-size: 42px;
+            margin-bottom: 20px;
+        }
+        
+        .hero-section p {
+            font-size: 18px;
+            opacity: 0.95;
+        }
+        
+        .section-title {
+            font-size: 32px;
+            color: #43A047;
+            margin-bottom: 40px;
+            text-align: center;
+        }
+        
+        .main-content {
+            padding: 60px 0;
+        }
+        
+        .card {
+            border-radius: 8px;
+            overflow: hidden;
+            transition: transform 0.3s ease, box-shadow 0.3s ease;
+        }
+        
+        .card:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 8px 16px rgba(0,0,0,0.15);
+        }
+        
+        .card-content h5 {
+            font-size: 24px;
+            color: #43A047;
+            margin-bottom: 15px;
+        }
+        
+        .card-content p {
+            line-height: 1.8;
+            color: #666;
+        }
+        
+        .features-section {
+            background: white;
+            padding: 60px 0;
+        }
+        
+        .feature-card {
+            text-align: center;
+            padding: 30px 20px;
+        }
+        
+        .feature-card i {
+            font-size: 48px;
+            color: #43A047;
+            margin-bottom: 20px;
+        }
+        
+        .feature-card h6 {
+            font-size: 20px;
+            color: #333;
+            margin-bottom: 15px;
+        }
+        
+        .subscription-section {
+            background: linear-gradient(135deg, #F5F5F5 0%, #E8F5E9 100%);
+            padding: 60px 0;
+        }
+        
+        .subscription-card {
+            border-radius: 12px;
+            padding: 40px;
+        }
+        
+        .subscription-card h5 {
+            color: #43A047;
+            font-size: 28px;
+            margin-bottom: 10px;
+        }
+        
+        .subscription-card p {
+            color: #666;
+            margin-bottom: 30px;
+        }
+        
+        footer {
+            background-color: #43A047;
+            color: white;
+            padding: 30px 0 20px 0;
+        }
+        
+        footer a {
+            transition: opacity 0.3s ease;
+        }
+        
+        footer a:hover {
+            opacity: 0.7;
+        }
+        
+        .social-icons i {
+            font-size: 32px;
+            margin: 0 15px;
+        }
+        
+        .btn-floating {
+            background-color: #43A047;
+        }
+        
+        .btn-floating:hover {
+            background-color: #388E3C;
+        }
+        
+        .btn {
+            background-color: #43A047;
+            border-radius: 25px;
+            padding: 0 30px;
+            text-transform: none;
+            font-weight: 500;
+        }
+        
+        .btn:hover {
+            background-color: #388E3C;
+        }
+        
+        .input-field input:focus {
+            border-bottom: 2px solid #43A047 !important;
+            box-shadow: 0 1px 0 0 #43A047 !important;
+        }
+        
+        .input-field label.active {
+            color: #43A047 !important;
+        }
+        
+        .modal h4 {
+            color: #43A047;
+            font-size: 28px;
+        }
+        
+        @media only screen and (max-width: 600px) {
+            .hero-section h1 {
+                font-size: 32px;
+            }
+            
+            .hero-section {
+                padding: 60px 0 40px 0;
+            }
+        }

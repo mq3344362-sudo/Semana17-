@@ -1,0 +1,218 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>EcoFuture - Tecnología Sostenible</title>
+    
+    <!-- Materialize CSS -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/materialize/1.0.0/css/materialize.min.css">
+    <!-- Material Icons -->
+    <link href="https://fonts.googleapis.com/icon?family=Material+Icons" rel="stylesheet">
+    <!-- Google Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@700&family=Roboto:wght@400;500&display=swap" rel="stylesheet">
+    
+</head>
+<body>
+    <!-- Navbar -->
+    <div class="navbar-fixed">
+        <nav>
+            <div class="nav-wrapper container">
+                <a href="#!" class="brand-logo">EcoFuture</a>
+                <a href="#" data-target="mobile-menu" class="sidenav-trigger"><i class="material-icons">menu</i></a>
+                <ul class="right hide-on-med-and-down">
+                    <li><a href="#inicio">Inicio</a></li>
+                    <li><a href="#nosotros">Nosotros</a></li>
+                    <li><a href="#contacto">Contacto</a></li>
+                </ul>
+            </div>
+        </nav>
+    </div>
+
+    <!-- Sidenav para móvil -->
+    <ul class="sidenav" id="mobile-menu">
+        <li><a href="#inicio" class="white-text">Inicio</a></li>
+        <li><a href="#nosotros" class="white-text">Nosotros</a></li>
+        <li><a href="#contacto" class="white-text">Contacto</a></li>
+    </ul>
+
+    <!-- Hero Section -->
+    <div class="hero-section" id="inicio">
+        <div class="container center-align">
+            <h1>Innovación para un Futuro Sostenible</h1>
+            <p>Tecnología verde que transforma el mundo</p>
+        </div>
+    </div>
+
+    <!-- Features Section -->
+    <div class="features-section">
+        <div class="container">
+            <h2 class="section-title">¿Por qué EcoFuture?</h2>
+            <div class="row">
+                <div class="col s12 m4">
+                    <div class="feature-card">
+                        <i class="material-icons">eco</i>
+                        <h6>Sostenibilidad</h6>
+                        <p>Soluciones ecológicas que reducen el impacto ambiental</p>
+                    </div>
+                </div>
+                <div class="col s12 m4">
+                    <div class="feature-card">
+                        <i class="material-icons">lightbulb</i>
+                        <h6>Innovación</h6>
+                        <p>Tecnología de vanguardia para los desafíos del mañana</p>
+                    </div>
+                </div>
+                <div class="col s12 m4">
+                    <div class="feature-card">
+                        <i class="material-icons">groups</i>
+                        <h6>Comunidad</h6>
+                        <p>Construyendo juntos un futuro mejor</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Nosotros Section -->
+    <div class="container main-content" id="nosotros">
+        <h2 class="section-title">Nuestra Misión</h2>
+        <div class="row">
+            <div class="col s12 m10 offset-m1">
+                <div class="card">
+                    <div class="card-image">
+                        <img src="https://images.unsplash.com/photo-1473341304170-971dccb5ac1e?w=1200" alt="Tecnología sostenible">
+                    </div>
+                    <div class="card-content">
+                        <h5>Transformando el Futuro</h5>
+                        <p>En EcoFuture desarrollamos soluciones tecnológicas innovadoras que contribuyen a un futuro más sostenible. Creemos firmemente que la tecnología y el cuidado del medio ambiente pueden ir de la mano para crear un mundo mejor.</p>
+                        <p>Nuestro equipo de expertos trabaja incansablemente para desarrollar productos que no solo sean eficientes, sino que también respeten y protejan nuestro planeta para las generaciones futuras.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Subscription Section -->
+    <div class="subscription-section" id="contacto">
+        <div class="container">
+            <div class="row">
+                <div class="col s12 m8 offset-m2">
+                    <div class="card subscription-card">
+                        <div class="center-align">
+                            <i class="material-icons" style="font-size: 48px; color: #43A047;">mail</i>
+                            <h5>Únete a Nuestra Comunidad</h5>
+                            <p>Recibe las últimas noticias sobre tecnología sostenible y nuestros proyectos innovadores</p>
+                        </div>
+                        <form id="subscriptionForm">
+                            <div class="input-field">
+                                <i class="material-icons prefix" style="color: #43A047;">account_circle</i>
+                                <input id="nombre" type="text" required>
+                                <label for="nombre">Nombre completo</label>
+                            </div>
+                            <div class="input-field">
+                                <i class="material-icons prefix" style="color: #43A047;">email</i>
+                                <input id="email" type="email" required>
+                                <label for="email">Correo Electrónico</label>
+                            </div>
+                            <div class="center-align">
+                                <button class="btn waves-effect waves-light" type="button" onclick="document.querySelector('.btn-floating').click()">
+                                    Suscribirse
+                                    <i class="material-icons right">send</i>
+                                </button>
+                            </div>
+                        </form>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Botón flotante -->
+    <div class="fixed-action-btn">
+        <a class="btn-floating btn-large modal-trigger pulse" href="#thanksModal">
+            <i class="material-icons">send</i>
+        </a>
+    </div>
+
+    <!-- Modal de agradecimiento -->
+    <div id="thanksModal" class="modal">
+        <div class="modal-content center-align">
+            <i class="material-icons" style="font-size: 64px; color: #43A047;">check_circle</i>
+            <h4>¡Gracias por suscribirte!</h4>
+            <p>Te mantendremos informado sobre nuestras últimas innovaciones en tecnología sostenible. Revisa tu correo para confirmar tu suscripción.</p>
+        </div>
+        <div class="modal-footer">
+            <a href="#!" class="modal-close waves-effect waves-green btn-flat" style="color: #43A047;">Cerrar</a>
+        </div>
+    </div>
+
+    <!-- Footer -->
+    <footer>
+        <div class="container">
+            <div class="row">
+                <div class="col s12 center-align social-icons">
+                    <a href="#" class="white-text">
+                        <i class="material-icons">facebook</i>
+                    </a>
+                    <a href="#" class="white-text">
+                        <i class="material-icons">email</i>
+                    </a>
+                    <a href="#" class="white-text">
+                        <i class="material-icons">link</i>
+                    </a>
+                </div>
+            </div>
+            <div class="row">
+                <div class="col s12 center-align">
+                    <p style="margin: 10px 0;">contacto@ecofuture.pe</p>
+                </div>
+            </div>
+        </div>
+        <div class="footer-copyright" style="background-color: rgba(0,0,0,0.1);">
+            <div class="container center-align">
+                © 2025 EcoFuture Perú. Todos los derechos reservados.
+            </div>
+        </div>
+    </footer>
+
+    <!-- Materialize JavaScript -->
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/materialize/1.0.0/js/materialize.min.js"></script>
+    
+    <script>
+        document.addEventListener('DOMContentLoaded', function() {
+            // Inicializar sidenav
+            var sidenav = document.querySelectorAll('.sidenav');
+            M.Sidenav.init(sidenav);
+            
+            // Inicializar modal
+            var modals = document.querySelectorAll('.modal');
+            M.Modal.init(modals);
+            
+            // Manejar envío del formulario
+            var form = document.getElementById('subscriptionForm');
+            var floatingBtn = document.querySelector('.btn-floating');
+            
+            floatingBtn.addEventListener('click', function(e) {
+                if (form.checkValidity()) {
+                    setTimeout(function() {
+                        form.reset();
+                    }, 500);
+                } else {
+                    e.preventDefault();
+                    M.toast({html: 'Por favor completa todos los campos', classes: 'red'});
+                }
+            });
+            
+            // Cerrar sidenav al hacer click en un enlace
+            var sidenavLinks = document.querySelectorAll('.sidenav a');
+            sidenavLinks.forEach(function(link) {
+                link.addEventListener('click', function() {
+                    var instance = M.Sidenav.getInstance(document.getElementById('mobile-menu'));
+                    instance.close();
+                });
+            });
+        });
+    </script>
+</body>
+</html>
